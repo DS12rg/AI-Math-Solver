@@ -1,0 +1,160 @@
+/* style.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input, textarea, button {
+    width: 96%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #d62828;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d62828;
+}
+
+.hidden {
+    display: none;
+}
+
+nav {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav button {
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background-color: #d62828;
+}
+
+#loadingSpinner {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.spinner {
+    border: 8px solid #f3f3f3;
+    border-top: 8px solid #d62828;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 2s linear infinite;
+    margin: auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.history-entry {
+    background: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+.historyContainer {
+    display: block;
+    visibility: visible;
+}
+
+textarea {
+    resize: none;
+    height: 100px;
+}
+/* General Button Styling */
+button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+/* Cool Red for All Buttons */
+button {
+    background-color: #e63946; /* Cool shade of red */
+}
+
+button:hover {
+    background-color: #d62828; /* Darker shade on hover */
+}
+
+/* Specific Green Styling for New Problem Button */
+#newProblemButton {
+    background-color: #2a9d8f; /* Cool green */
+}
+
+#newProblemButton:hover {
+    background-color: #21867a; /* Darker green on hover */
+}
+
+#feedback-options {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+#feedback-options button {
+    padding: 5px 10px; /* Smaller button size */
+    border-radius: 5px;
+    border: none;
+    background-color: #e63946;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-align: center;
+}
+
+#feedback-options button:hover {
+    background-color: #d62828;
+}
+
+#answer-div, #numerical-solution-div, #explanation-div {
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
